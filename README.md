@@ -35,17 +35,22 @@ The player controls a spinning character at the bottom of the canvas while diffe
 
 ### Main Menu
 
-![Main menu](screenshots/mainMenu.png)
+<p align="center">
+  <img src="screenshots/mainMenu.png" alt="Main menu" width="50%">
+</p>
 
 ### Gameplay
 
-![Gameplay](screenshots/gamePlay.png)
+<p align="center">
+  <img src="screenshots/gamePlay.png" alt="Gameplay" width="50%">
+</p>
 
 ### Game Over Screens
 
-![Game over screen 1](screenshots/endingScreen_1.png)
-
-![Game over screen 2](screenshots/endingScreen_2.png)
+<p align="center">
+  <img src="screenshots/endingScreen_1.png" alt="Game over screen 1" width="45%">
+  <img src="screenshots/endingScreen_2.png" alt="Game over screen 2" width="45%">
+</p>
 
 ## Controls
 
