@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html>
+<div id="backgroundImage">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="author" content="Samma">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Herta Money Maker</title>
+    <link rel="stylesheet" type="text/css" href="styles.css">
+  </head>
+  <body>
+    <audio id="bgm-home">
+      <source src="sound/train.mp3" type="audio/mpeg">
+    </audio>
+    <audio id="bgm-game-1">
+      <source src="sound/train.mp3" type="audio/mpeg">
+    </audio>
+    <audio id="bgm-game-2">
+      <source src="sound/bhudda.mp3" type="audio/mpeg">
+    </audio>
+    <audio id="bgm-over-w1">
+      <source src="sound/cchc.mp3" type="audio/mpeg">
+    </audio>
+    <audio id="bgm-over-l1">
+      <source src="sound/gd.mp3" type="audio/mpeg">
+    </audio>
+    <audio id="bgm-over-w2">
+      <source src="sound/ez4ence.mp3" type="audio/mpeg">
+    </audio>
+    <audio id="bgm-over-l2">
+      <source src="sound/halo.mp3" type="audio/mpeg">
+    </audio>
+    <audio id="kuru-g1">
+      <source src="sound/kuru.mp3" type="audio/mpeg">
+    </audio>
+    <audio id="kuru-b1">
+      <source src="sound/gomen.mp3" type="audio/mpeg">
+    </audio>
+    <audio id="kuru-g2">
+      <source src="sound/a.mp3" type="audio/mpeg">
+    </audio>
+    <audio id="kuru-b2">
+      <source src="sound/augh.mp3" type="audio/mpeg">
+    </audio>
+    <audio id="play">
+      <source src="sound/play.mp3" type="audio/mpeg">
+    </audio>
+    <div id="score-time-container" style="display: none;">
+      <div id="score">Score: 0</div>
+      <div id="timer">Time: 60s</div>
+      <div id="score-time-background"></div>
+    </div>
+    <div id="canvas-container" style="display: none;">
+      <canvas id="game-canvas"></canvas>
+      <div id="canvas-background"></div>
+    </div>
+    <div id="player-animation"></div>
+    <div id="catch-count" style="display: none;">
+      <div id="catch-count-background"></div>
+      <div id="catch-count-content">
+        <p id="credit-count">Credit: 0</p>
+        <p id="jade-count">Jade: 0</p>
+        <p id="normal-trash-count">Normal Trash: 0</p>
+        <p id="gold-trash-count">Gold Trash: 0</p>
+        <p id="trash-can-count">Trash Can: 0</p>
+      </div>
+    </div>
+    
+    <div id="home-screen">
+      <h1 id="chinese">黑塔轉圈圈賺大錢</h1>
+      <h4 id="english">HERTA MONEY MAKER</h4>
+      <h3 id="author">Made by Samma</h3>
+      <h5 id="credit">Fan project - background credit to @teykio.</h5>
+      <h5 id="disclaimer">I do not own the characters, music, or original assets used here.</h5>
+      <div id="options">
+        <div id="options-background"></div>
+        <h3 id="howToPlay">-How to Play-</h3>
+        <div id="details">
+          <h5>A, LEFT KEY -> Move Left</h5>
+          <h5>D, RIGHT KEY -> Move Right</h5>
+          <h5>MOUSE DRAG -> Move Left/Right</h5>
+          <h5>Q -> Quit Game </h5>
+          <h5>1 -> Increase Herta Spin Speed</h5>
+          <h5>2 -> Decrease Herta Spin Speed</h5>
+          <h5>3 -> Increase Herta Size</h5>
+          <h5>4 -> Decrease Herta Size</h5>
+          <h5>5 -> Play Sound Set 1</h5>
+          <h5>6 -> Play Sound Set 2</h5>
+        </div>
+      </div>
+      <button id="start-button">Start Game</button>
+    </div>
+    
+    <div id="game-over-screen" style="display: none;">
+      <h1>Game Over</h1>
+      <div id="game-over-background"></div>
+      <div id="final-score">Final Score: 0</div>
+      <img id="game-over-image" src="" alt="Game Over Image">
+      <button id="restart-button">Restart Game</button>
+    </div>
+  
+    <script src="game.js"></script>
+  </body>
+</div>
+</html>

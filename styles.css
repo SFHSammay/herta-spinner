@@ -1,0 +1,279 @@
+#backgroundImage{
+  background-image: url("image/bonkers.gif");
+  background-size: cover;
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  z-index: -1;
+}
+
+
+#player {
+  width: 50px;
+  height: 50px;
+  background-color: #000;
+  position: absolute;
+  bottom: 0;
+  left: 175px;
+}
+
+.block {
+  width: 50px;
+  height: 50px;
+  position: absolute;
+}
+
+#score-time-container {
+  position: absolute;
+  border: 1px solid black;  
+  width: 150px;
+  height: 90px;
+  top: 15%;
+  left: 65%;
+  text-align: center;
+}
+
+#score {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  font-size: 24px;
+  margin-right: 10px;
+  font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+
+}
+
+#timer {
+  position: absolute;
+  top: 50px;
+  left: 10px;
+  font-size: 24px;
+  margin-right: 10px;
+  font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+#score-time-background {
+  position: absolute;
+  width: 150px;
+  height: 90px;
+  background-color: white;
+  opacity: 0.75;
+  z-index: -1;
+}
+
+#game-over-screen {
+  position: absolute;
+  display: none;
+  width: 300px;
+  height: 125px;
+  border: 1px solid black;
+  top: 35%;
+  left:20%;
+}
+
+#game-over-screen h1 {
+  position: absolute;
+  top: 2%;
+  left: 22.5%;
+  color: darkmagenta;
+  text-align: center;
+  font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+#game-over-image {
+  position: absolute;
+  left: 175%;
+  top: -100%;
+  width: 500px;
+  height: 500px;
+}
+#game-over-background {
+  position: absolute;
+  background-color: white;
+  opacity: 0.75;
+  width: 300px;
+  height: 125px;
+  z-index: -1;;
+}
+#final-score {
+  position:absolute;
+  font-size: 20px;
+  top: 70%;
+  left: 27.5%;
+  color: darkmagenta;
+  text-align: center;
+  font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+#canvas-container{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position:absolute;
+  top: 10%;
+  left: 33%;
+  z-index: 2;
+}
+#game-canvas {
+  position: absolute;
+  border: 1px solid black;  
+  width: 400px;
+  height: 500px;
+  z-index: 2;
+}
+#canvas-background{
+  position:absolute;
+  background-color: white;
+  width: 400px;
+  height: 500px;
+  opacity: 0.8;
+  z-index: 1;
+}
+
+#catch-count {
+  position: absolute;
+  border: 1px solid black;  
+  top: 35%;
+  left: 65%;
+  width: 150px;
+  height: 200px;
+}
+#catch-count-content {
+  top: 50px;
+  left: 10px;
+  font-size: 18px;
+  text-align: left;
+  margin-left: 12px;
+  font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+#catch-count-background{
+  position:absolute;
+  background-color: white;
+  opacity:0.75;
+  width: 150px;
+  height: 200px;
+  z-index: -1;
+}
+#home-screen {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+
+#chinese {
+  position: absolute;
+  margin-left: 3%;
+  margin-top: 3%;
+  margin-bottom: 1%;
+  font-size: 100px;
+  color: blueviolet;
+  -webkit-text-stroke-width: 1px;
+  -webkit-text-stroke-color: darkblue;
+  font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+#english {
+  position: absolute;
+  top: 175px;
+  margin-left: 3.2%;
+  margin-top: 1%;
+  margin-bottom: 2%;
+  font-size: 40px;
+  color: blueviolet;
+  -webkit-text-stroke-width: 1px;
+  -webkit-text-stroke-color: darkblue;
+  font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+#author {
+  position: absolute;
+  top: 575px;
+  margin-left: 4%;
+  margin-top: 1%;
+  margin-bottom: 2%;
+  font-size: 20px;
+  color:maroon;
+  font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+#credit {
+  position: absolute;
+  top: 600px;
+  margin-left: 4%;
+  margin-top: 1%;
+  margin-bottom: 2%;
+  font-size: 20px;
+  color:maroon;
+  font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+#disclaimer {
+  position: absolute;
+  top: 625px;
+  margin-left: 4%;
+  margin-top: 1%;
+  margin-bottom: 2%;
+  font-size: 20px;
+  color:maroon;
+  font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+#options {
+  position: absolute;
+  top: 20%;
+  right: 15%;
+  
+  font-size: 18px;
+  color:darkmagenta;
+  font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+  width: 300px;
+  height: 500px;
+  border: 1px solid black;  
+}
+
+#options-background {
+  position: absolute;
+  background-color: lightgoldenrodyellow;
+  width: 300px;
+  height: 500px;
+  opacity: 0.5;
+  z-index: -1;
+}
+#howToPlay {
+  font-size: 24px;
+  color: darkmagenta;
+  text-align: center;
+  font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+#details{
+  margin-left: 12%;
+}
+#start-button {
+  position: absolute;
+  top: 50%;
+  left: 4%;
+  padding: 15px 30px;
+  font-size: 36px;
+  background-color: lightpink;
+  border: 1px solid magenta;
+  color:darkblue;
+  opacity: 0.8;
+  font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+  
+}
+#restart-button {
+  margin-top: 50%;
+  margin-left:2.5%;
+  
+  padding: 15px 30px;
+  font-size: 36px;
+  background-color: lightpink;
+  border: 1px solid magenta;
+  color:darkblue;
+  opacity: 0.8;
+  font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+

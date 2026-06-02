@@ -1,0 +1,13 @@
+*.pdf
+*.PDF
+*.ppt
+*.PPT
+*.pptx
+*.PPTX
+
+image/
+sound/
+
+.DS_Store
+Thumbs.db
+desktop.ini
